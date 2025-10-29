@@ -1,0 +1,25 @@
+CSV Data Analysis Summary
+==========================
+
+Total Rows: 10
+Average Exam Score: 73.40
+Average Study Hours: 11.90
+
+Average Exam Score by Group:
+  Group A: 55.75
+  Group B: 78.67
+  Group C: 91.67
+
+Trend Line:
+  exam_score = 2.49 * hours + 43.77
+
+Correlation Matrix:
+                             age  hours_studied_per_week  exam_score
+age                     1.000000                0.964610    0.932624
+hours_studied_per_week  0.964610                1.000000    0.982645
+exam_score              0.932624                0.982645    1.000000
+
+Key Insights:
+  - Students who study more hours tend to score higher.
+  - The strongest correlation with exam score is 'hours_studied_per_week' (0.98).
+  - Study Group C performed the best with an average score of 91.67.
